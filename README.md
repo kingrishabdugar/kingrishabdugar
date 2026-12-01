@@ -37,7 +37,7 @@ rishab = {
 
 ### 🛠️ Things I've built (and would show my manager)
 
-- **[Fizzdoc](https://github.com/kingrishabdugar/fizzdoc)**: 70+ PDF, image, audio and Office tools that run inside your browser tab. Your files never leave it, and CI fails the build if a single request even tries. TypeScript + WebAssembly. Try it at [fizzdoc.com](https://fizzdoc.com).
+- **[Fizzdoc](https://github.com/kingrishabdugar/fizzdoc)**: 94 free tools that run inside your browser tab: a PDF editor, a video editor, a passport photo maker, a QR code generator and scanner, background removal, speech to text, and PDF, Word, Excel and PowerPoint tools. Your files never leave it, and CI fails the build if a single request even tries. TypeScript + WebAssembly. Try it at [fizzdoc.com](https://fizzdoc.com).
 - **A multi-agent platform**: 20+ agents, 40+ tools, ~1,000 concurrent users, and one very patient orchestrator.
 - **A voice + chat assistant** with sub-2s voice authentication, because nobody enjoys saying their date of birth twice.
 - **[Gyanshala](https://gyanshala.pages.dev)**: learning games for kids, each one a single HTML file. No backend, no ads, no server bill.
