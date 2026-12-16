@@ -23,17 +23,19 @@ I teach language models to behave like dependable software. Most days, they list
 
 Senior Data Scientist. Before that, three years shipping chat and voice AI that people called ~150K times a month, and mostly didn't hang up on.
 
+<!-- PROFILE-FACTS:START -->
 ```python
 rishab = {
-    "day_job": "Senior Data Scientist",
+    "day_job": "Senior Data Scientist @ V4C",
     "currently_into": ["causal ML", "uplift models", "agents that know when to stop"],
     "previously": "conversational AI, multi-agent platforms, context engineering",
-    "certified_in": ["AWS", "GCP", "Azure", "Claude Architect (Foundations + Professional)"],  # collecting them like Infinity Stones
+    "certified_in": ["Claude (4 badges)", "Databricks", "GCP", "AWS", "Azure"],  # collecting them like Infinity Stones
     "competitive_programming": {"LeetCode": "Knight", "CodeChef": "4★ (peak)"},
     "side_quest": "fizzdoc.com",
     "off_duty": ["cosmology", "badminton", "sketching", "shayari"],
 }
 ```
+<!-- PROFILE-FACTS:END -->
 
 ### 🛠️ Things I've built (and would show my manager)
 
