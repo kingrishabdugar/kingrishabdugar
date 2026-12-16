@@ -29,7 +29,7 @@ rishab = {
     "day_job": "Senior Data Scientist @ V4C",
     "currently_into": ["causal ML", "uplift models", "agents that know when to stop"],
     "previously": "conversational AI, multi-agent platforms, context engineering",
-    "certified_in": ["Claude (4 badges)", "Databricks", "GCP", "AWS", "Azure"],  # collecting them like Infinity Stones
+    "certified_in": ["Claude (5 badges)", "Databricks", "GCP", "AWS", "Azure"],  # collecting them like Infinity Stones
     "competitive_programming": {"LeetCode": "Knight", "CodeChef": "4★ (peak)"},
     "side_quest": "fizzdoc.com",
     "off_duty": ["cosmology", "badminton", "sketching", "shayari"],
