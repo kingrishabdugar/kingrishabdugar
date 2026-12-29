@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Rishab Dugar Jain&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 129, Total Commits  : 1376, Total PRs: 248, Total Issues: 53, Contributed to (last year): 18</desc>
+        <desc id="descId">Total Stars Earned: 129, Total Commits  : 1377, Total PRs: 248, Total Issues: 53, Contributed to (last year): 18</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 67.73124868925404;
+        stroke-dashoffset: 67.72006599914583;
       }
     }
   
